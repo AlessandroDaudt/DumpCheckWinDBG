@@ -1,0 +1,21 @@
+# DumpCheck runtime data
+Dbg/
+work/
+DumpCheck-Reports/
+*.dmp
+*.mdmp
+*.hdmp
+*.windbg.txt
+
+# Installer downloads and logs
+Downloads/
+*.stdout.tmp
+*.stderr.tmp
+*.log
+
+# PowerShell/editor noise
+*.ps1xml
+*.user
+*.suo
+*.tmp
+Thumbs.db
